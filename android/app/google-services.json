@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629277520163",
+    "project_id": "flutter-notes-ead68",
+    "storage_bucket": "flutter-notes-ead68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629277520163:android:6441424e4988fa21529c96",
+        "android_client_info": {
+          "package_name": "com.rol.notes.notes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGKI48wltAd5gCj1A1Ff8wrYpf_Nd0OKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
