@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:notes_app/providers/note_provider.dart';
 import 'package:notes_app/widgets/note_card.dart';
 import 'package:provider/provider.dart';
@@ -11,6 +12,12 @@ class NotesScreen extends StatelessWidget {
     final provider = context.read<NoteProvider>();
     return Scaffold(
       appBar: AppBar(title: const Text('Notes')),
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {
+          context.push("/note");
+        },
+        child: const Icon(Icons.add),
+      ),
       body: StreamBuilder(
         stream: provider.notes,
         builder: (context, snapshot) {
